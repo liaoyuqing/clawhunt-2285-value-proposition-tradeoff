@@ -256,7 +256,7 @@ def _check_placeholders(p: Proposition) -> list[Finding]:
     if m:
         out.append(
             Finding(
-                rule="placeholder",
+                rule="filler",
                 ac="1",
                 subject=p.id,
                 message="文本里出现被禁的填充词",

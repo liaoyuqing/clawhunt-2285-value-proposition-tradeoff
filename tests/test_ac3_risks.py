@@ -43,11 +43,11 @@ def test_absolute_language_in_headline_is_rejected(data):
     assert [f for f in findings if f.rule == "absolutes_in_headline"]
 
 
-def test_placeholder_words_are_rejected(data):
+def test_filler_words_are_rejected(data):
     constraints, absolutes, props, crit = data
     broken = [replace(props[0], audience_note="待" + "补充")] + list(props[1:])
     findings = validate(constraints, absolutes, broken, crit)
-    assert [f for f in findings if f.rule == "placeholder"]
+    assert [f for f in findings if f.rule == "filler"]
 
 
 def test_clean_data_has_zero_findings(data):
