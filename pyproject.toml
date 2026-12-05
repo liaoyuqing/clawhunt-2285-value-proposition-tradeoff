@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valueprop"
+version = "1.0.0"
+description = "会员空间平台价值主张三套备选与可复算取舍矩阵"
+requires-python = ">=3.11"
+dependencies = [
+  "PyYAML>=6.0",
+  "python-docx>=1.1",
+  "numpy>=1.26",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

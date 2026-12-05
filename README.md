@@ -21,6 +21,8 @@
 | `tools/verify_docx.py` | 重新打开 Word 文件，断言章节、表格数与排名顺序 |
 | `tools/dump_docx.py` | 把 Word 内容转成带表格的纯文本，便于不开 Word 也能逐段核对 |
 | `tests/` | 37 个用例，覆盖三条验收标准、边界值与端到端构建 |
+| `pyproject.toml` | 包元数据与依赖声明，并让 `pytest` 自动把 `src` 加入导入路径 |
+| `conftest.py` | 根级导入路径兜底，未安装包时也能直接跑测试 |
 
 ## 运行
 
@@ -28,11 +30,14 @@
 
 ```
 python -m pip install -r requirements.txt
+python -m pip install -e .
 python -m valueprop.build
 python tools/verify_docx.py
 python tools/dump_docx.py
 python -m pytest
 ```
+
+若不想安装包，跳过 `pip install -e .`，改用 `python -m pytest`（根级 `conftest.py` 会把 `src` 放进导入路径）与 `$env:PYTHONPATH='src'; python -m valueprop.build`。三个 `tools/` 脚本不依赖包导入，直接运行即可。
 
 Windows 下若终端为 GBK 代码页，先设 `PYTHONUTF8=1` 或加 `-X utf8`，否则中文输出会乱码但不影响文件内容。
 

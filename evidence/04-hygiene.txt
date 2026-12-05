@@ -1,3 +1,3 @@
-﻿scanned files: 33
+﻿scanned files: 35
 RESULT | CLEAN
 EXIT=0
