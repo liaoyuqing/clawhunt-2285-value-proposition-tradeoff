@@ -1,0 +1,11 @@
+﻿artifacts:
+  docx = deliverables/value-proposition-tradeoff-v1.0.docx
+  markdown = out/value-proposition.md
+  markdown_codepoints = 6055
+matrix:
+  A total 4.20 rank 1
+  B total 3.78 rank 2
+  C total 3.33 rank 3
+sensitivity: flip=0.1786 verdict=stable
+validation findings: 0
+EXIT=0

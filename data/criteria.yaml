@@ -1,0 +1,33 @@
+version: "1.0"
+# 取舍分析的四个维度，权重为主口径；敏感性分析会在权重半径内重新归一
+dimensions:
+  - key: impact
+    label: 打动力
+    weight: 0.35
+    question: 主张能不能在三十秒内让企业主觉得与自己有关
+  - key: deliverability
+    label: 可兑现度
+    weight: 0.30
+    question: 三十周内首期系统与现有团队能不能真的交付并维持
+  - key: differentiation
+    label: 差异化
+    weight: 0.20
+    question: 换成隔壁园区说同一句话，是否还成立
+  - key: provability
+    label: 可证明性
+    weight: 0.15
+    question: 能否用系统内可复算的数字对外证明，而不是靠个案
+# 每个维度下三个子判据，等权，分数 1-5
+subcriteria:
+  impact: [痛点强度, 决策相关性, 记忆度]
+  deliverability: [现有系统支撑, 三十周内可上线, 运营依赖]
+  differentiation: [相对场地运营方, 相对同类空间, 语境独特性]
+  provability: [指标可计数, 归因清晰, 取证成本]
+# 敏感性参数
+sensitivity:
+  seed: 20251205
+  weight_jitter: 0.05
+  score_jitter: 1
+  draws: 2000
+  equal_weight_scenario: true
+  win_rate_threshold: 0.95

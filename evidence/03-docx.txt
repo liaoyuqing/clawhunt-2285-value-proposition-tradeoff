@@ -1,0 +1,15 @@
+﻿PASS | paragraphs | 65
+PASS | tables | 14
+PASS | has_A_section | A section
+PASS | has_B_section | B section
+PASS | has_C_section | C section
+PASS | has_headline_A | A headline
+PASS | has_matrix | matrix heading
+PASS | has_sensitivity | sensitivity heading
+PASS | has_recommendation | recommendation heading
+PASS | dimension_tables | 4
+PASS | matrix_rows | 3
+PASS | matrix_descending | 4.2,3.78,3.33
+PASS | matrix_ranks | 1,2,3
+RESULT | PASS
+RESULT=0

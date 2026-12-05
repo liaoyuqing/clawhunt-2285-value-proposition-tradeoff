@@ -1,0 +1,35 @@
+AC | CHECK | SUBJECT | OBSERVED | EXPECTED | STATE
+AC1 | headline-codepoints | A | 12 | <=20 | PASS
+AC1 | supports-count | A | 3 | 3 | PASS
+AC1 | supports-have-metric | A | 3 | 3 | PASS
+AC2 | dimensions-scored | A | 4 | 4 | PASS
+AC2 | dimensions-with-reason | A | 4 | 4 | PASS
+AC2 | sub-scores-in-range | A | 12 | 12 | PASS
+AC3 | overpromise-risk | A | 1 | >=1 | PASS
+AC3 | risk-fields-complete | A | 1 | >=1 | PASS
+AC1 | headline-codepoints | B | 15 | <=20 | PASS
+AC1 | supports-count | B | 3 | 3 | PASS
+AC1 | supports-have-metric | B | 3 | 3 | PASS
+AC2 | dimensions-scored | B | 4 | 4 | PASS
+AC2 | dimensions-with-reason | B | 4 | 4 | PASS
+AC2 | sub-scores-in-range | B | 12 | 12 | PASS
+AC3 | overpromise-risk | B | 1 | >=1 | PASS
+AC3 | risk-fields-complete | B | 1 | >=1 | PASS
+AC1 | headline-codepoints | C | 11 | <=20 | PASS
+AC1 | supports-count | C | 3 | 3 | PASS
+AC1 | supports-have-metric | C | 3 | 3 | PASS
+AC2 | dimensions-scored | C | 4 | 4 | PASS
+AC2 | dimensions-with-reason | C | 4 | 4 | PASS
+AC2 | sub-scores-in-range | C | 12 | 12 | PASS
+AC3 | overpromise-risk | C | 1 | >=1 | PASS
+AC3 | risk-fields-complete | C | 1 | >=1 | PASS
+MATRIX | ranking | all | A:4.20 > B:3.78 > C:3.33 | descending | PASS
+SENS | scenario-winner | base | A | any | PASS
+SENS | scenario-winner | equal | A | any | PASS
+SENS | scenario-winner | deliverability_heavy | A | any | PASS
+SENS | scenario-winner | impact_heavy | A | any | PASS
+SENS | scenario-winner | provability_heavy | A | any | PASS
+SENS | flip-delta | differentiation->deliverability | 0.179 | >= 0.05 | PASS
+SENS | verdict | all | stable | stable | PASS
+DOCX | exists | deliverables | 46049 | > 0 bytes | PASS
+DOCX | markdown-codepoints | out/value-proposition.md | 6055 | > 0 | PASS

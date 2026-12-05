@@ -1,0 +1,160 @@
+{
+  "matrix": [
+    {
+      "id": "A",
+      "name": "找到合作伙伴",
+      "total": 4.2,
+      "rank": 1,
+      "dims": {
+        "impact": 3.6667,
+        "deliverability": 4.6667,
+        "differentiation": 4.3333,
+        "provability": 4.3333
+      }
+    },
+    {
+      "id": "B",
+      "name": "被信任与被看见",
+      "total": 3.7833,
+      "rank": 2,
+      "dims": {
+        "impact": 3.3333,
+        "deliverability": 5.0,
+        "differentiation": 2.3333,
+        "provability": 4.3333
+      }
+    },
+    {
+      "id": "C",
+      "name": "在这里完成成交",
+      "total": 3.3333,
+      "rank": 3,
+      "dims": {
+        "impact": 5.0,
+        "deliverability": 2.0,
+        "differentiation": 3.6667,
+        "provability": 1.6667
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "key": "base",
+      "label": "主口径 0.35/0.30/0.20/0.15",
+      "winner": "A",
+      "margin": 0.4167,
+      "totals": {
+        "A": 4.2,
+        "B": 3.7833,
+        "C": 3.3333
+      }
+    },
+    {
+      "key": "equal",
+      "label": "四维等权 各 0.25",
+      "winner": "A",
+      "margin": 0.5,
+      "totals": {
+        "A": 4.25,
+        "B": 3.75,
+        "C": 3.0834
+      }
+    },
+    {
+      "key": "deliverability_heavy",
+      "label": "可兑现度加倍到 0.60",
+      "winner": "A",
+      "margin": 0.2436,
+      "totals": {
+        "A": 4.3077,
+        "B": 4.0641,
+        "C": 3.0257
+      }
+    },
+    {
+      "key": "impact_heavy",
+      "label": "打动力加倍到 0.70",
+      "winner": "A",
+      "margin": 0.2963,
+      "totals": {
+        "A": 4.0617,
+        "B": 3.6666,
+        "C": 3.7654
+      }
+    },
+    {
+      "key": "provability_heavy",
+      "label": "可证明性加倍到 0.30",
+      "winner": "A",
+      "margin": 0.3624,
+      "totals": {
+        "A": 4.2174,
+        "B": 3.855,
+        "C": 3.116
+      }
+    }
+  ],
+  "sensitivity": {
+    "seed": 20251205,
+    "draws": 2000,
+    "weight_jitter": 0.05,
+    "score_jitter": 1,
+    "win_rate_weights_only": {
+      "A": 1.0,
+      "B": 0.0,
+      "C": 0.0
+    },
+    "win_rate_scores_only": {
+      "A": 0.9115,
+      "B": 0.087,
+      "C": 0.0015
+    },
+    "win_rate_combined": {
+      "A": 0.9075,
+      "B": 0.0905,
+      "C": 0.002
+    },
+    "rank_mode": {
+      "A": 1,
+      "B": 2,
+      "C": 3
+    },
+    "rank_p1_share": {
+      "A": 0.9075,
+      "B": 0.0905,
+      "C": 0.002
+    },
+    "total_min": {
+      "A": 3.2982,
+      "B": 2.9802,
+      "C": 2.4708
+    },
+    "total_max": {
+      "A": 4.8248,
+      "B": 4.366,
+      "C": 3.9064
+    },
+    "flip_delta": 0.1786,
+    "flip_axis": "differentiation->deliverability",
+    "flip_share": 0.893,
+    "verdict": "stable",
+    "notes": [
+      "最薄的一轴：把 differentiation 的权重下调 0.179（相当于该维权重的 89%）并等量转给 deliverability，次选即反超。"
+    ]
+  },
+  "recommendation": {
+    "winner": "A",
+    "runner_up": "B",
+    "headline": "用 A「找到合作伙伴」作为对外主主张：在这里找到下一家合作伙伴",
+    "why_short": "在主口径下 A 得 4.20 分，领先次选 B 0.42 分；拉得最开的是差异化上领先 2.00 分，最接近的是可兑现度上落后 0.33 分。"
+  },
+  "validation": {
+    "findings": 0,
+    "rules": []
+  },
+  "artifacts": {
+    "docx": "deliverables/value-proposition-tradeoff-v1.0.docx",
+    "markdown": "out/value-proposition.md",
+    "markdown_codepoints": 6055
+  }
+}
